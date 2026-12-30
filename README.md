@@ -1,16 +1,12 @@
 # WordPress Remastered
 
-Personal website for Jaffar Shariff — web advisor and developer specialising in WordPress, hosting, and AI automation.
+Concept redesign of a WordPress-style marketing site, rebuilt as a fast React front-end — exploring how classic WordPress layouts translate to a modern component stack. Informed by 3+ years of WordPress hosting support at Newfold Digital.
 
-Built with React, TypeScript, Vite, and Tailwind CSS.
-
-- Website: https://jaffar.website/
-- GitHub: https://github.com/jaffar-shariff
-- LinkedIn: https://www.linkedin.com/in/jaffar0017/
-
-## Run locally
+React · TypeScript · Vite · Tailwind CSS · shadcn/ui
 
 ```bash
 npm install
 npm run dev
 ```
+
+By [Jaffar Shariff](https://github.com/jaffar-shariff) — Technical Operations & AI Automation, Mysore.
